@@ -7,4 +7,4 @@ This is some text for the **LEARNING WiKi **Sub Page 1 - using some editing feat
 * 2
 * 3
 
-[Link t  the news](www.abc.net.au/justin)
+[Link to the news](http://www.abc.net.au/justin)
